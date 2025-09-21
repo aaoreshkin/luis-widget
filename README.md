@@ -1,75 +1,41 @@
-# Nuxt Minimal Starter
+# Luis Widget
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Nuxt 4 приложение с виджетами и API.
 
-## Setup
+## Быстрый старт
 
-Make sure to install dependencies:
+### Docker (рекомендуется)
 
 ```bash
-# npm
-npm install
+# Запуск
+docker-compose up -d
 
-# pnpm
-pnpm install
+# Проверка
+docker-compose ps
+docker-compose logs -f
 
-# yarn
+# Остановка
+docker-compose down
+```
+
+### Локальная разработка
+
+```bash
+# Установка зависимостей
 yarn install
 
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
+# Запуск dev сервера
 yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+## Структура проекта
 
-Build the application for production:
+- `app/` - страницы и компоненты
+- `server/api/` - API endpoints
+- `shared/types/` - типы TypeScript
+- `public/` - статические файлы
 
-```bash
-# npm
-npm run build
+## Доступ
 
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+- Приложение: http://localhost:3000
+- API: http://localhost:3000/api/
