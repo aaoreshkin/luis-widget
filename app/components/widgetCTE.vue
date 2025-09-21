@@ -49,6 +49,9 @@ aside {
 
     img {
       margin: 0 0 -20px 0;
+      animation: slideIn 0.6s ease-out forwards;
+      transform: translateY(100px);
+      opacity: 0;
     }
   }
 
@@ -58,6 +61,19 @@ aside {
     border: 3px solid var(--color-primary-accent);
     object-fit: cover;
     width: 64px;
+
+    &:nth-child(1) { animation-delay: 0.1s; }
+    &:nth-child(2) { animation-delay: 0.2s; }
+    &:nth-child(3) { animation-delay: 0.3s; }
+    &:nth-child(4) { animation-delay: 0.4s; }
+    &:nth-child(5) { animation-delay: 0.5s; }
+  }
+
+  @keyframes slideIn {
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
   }
 
   &:hover {
@@ -78,6 +94,8 @@ aside {
 
       img {
         margin: 0 -8px -20px;
+        transform: translateY(0);
+        opacity: 1;
       }
     }
 
